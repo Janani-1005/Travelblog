@@ -1,0 +1,39 @@
+
+.hero {
+  color: rgb(5, 5, 5);
+  padding: 100px 20px;
+  text-align: center;
+  position: relative;
+  background:url('https://t3.ftcdn.net/jpg/07/80/95/16/360_F_780951672_cJzVeOxybkHkCkFDIOGUAlcq2ADIHVO7.jpg');
+}
+
+.hero h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.hero-intro {
+  font-size: 20px;
+  font-family:sans-serif;
+  max-width: 700px;
+  margin: 0 auto 30px;
+  line-height: 1.5;
+  font-weight: bold; 
+  color:black;
+}
+
+.cta-btn {
+  display: inline-block;
+  background: #ff6600;
+  color: white;
+  padding: 12px 25px;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: 500;
+  transition: background 0.3s;
+}
+
+.cta-btn:hover {
+  background: #e65c00;
+}
